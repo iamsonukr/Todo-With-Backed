@@ -1,0 +1,30 @@
+# Dependencies and generated output (at any depth)
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Local environment and secrets; keep setup templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs and local caches
+*.log
+.npm/
+.cache/
+
+# Editor and operating system files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
